@@ -15,7 +15,7 @@ void main() {
     await tester.pumpWidget(const NumGridApp());
 
     // Verify that the title text is shown.
-    expect(find.text('NumGrid'), findsOneWidget);
+    expect(find.text('Number Pattern Visualizer'), findsOneWidget);
     // Verify that numbers from the grid are present.
     expect(find.text('1'), findsOneWidget);
     expect(find.text('100'), findsOneWidget);
